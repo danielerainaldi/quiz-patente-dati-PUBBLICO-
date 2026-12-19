@@ -1,0 +1,42 @@
+{
+ "fonte": "Portale dell'Automobilista (MIT), listato patente A-B",
+ "dataPdf": "2026-09-17",
+ "domande": 7020,
+ "parti": 5,
+ "perParte": 1404,
+ "campi": [
+  "id",
+  "text",
+  "answer",
+  "chapterId",
+  "image"
+ ],
+ "immagini": "https://raw.githubusercontent.com/Pando8765/quiz-patente-api/HEAD/images/{image}.jpg",
+ "capitoli": {
+  "11": "Definizioni, veicoli e doveri del conducente",
+  "8": "Segnali di pericolo",
+  "9": "Segnali di precedenza",
+  "10": "Segnali di divieto",
+  "2": "Segnali di obbligo",
+  "1": "Segnali di indicazione",
+  "3": "Pannelli integrativi dei segnali",
+  "4": "Segnali complementari, temporanei e di cantiere",
+  "7": "Segnaletica orizzontale",
+  "6": "Semafori e agenti del traffico",
+  "15": "Velocità e passaggi a livello",
+  "16": "Distanza di sicurezza",
+  "12": "Circolazione, posizione e manovre",
+  "5": "Precedenza agli incroci",
+  "17": "Norme sul sorpasso",
+  "18": "Fermata, sosta, arresto e partenza",
+  "13": "Veicolo fermo, autostrade e strade extraurbane",
+  "14": "Luci, clacson, spie e simboli",
+  "19": "Cinture, bambini, casco e dispositivi di sicurezza",
+  "20": "Patenti, documenti e sanzioni",
+  "21": "Prevenzione e comportamento in caso di incidente",
+  "22": "Condizioni del conducente e primo soccorso",
+  "23": "Responsabilità e assicurazione",
+  "24": "Consumi, ambiente e inquinamento",
+  "25": "Meccanica, manutenzione e tenuta di strada"
+ }
+}
